@@ -9,7 +9,7 @@ const CardContext = createContext<CardContextType | null>(null);
 
 const CardProvider = ({ children }: CardProviderProps) => {
   const initialCard = {
-    cardName: "Jane Appleseed",
+    cardName: "MOHAMED-ANTAR",
     cardNumber: "0000 0000 0000 0000",
     expMonth: "00",
     expYear: "00",

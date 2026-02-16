@@ -40,7 +40,7 @@ export default function Form({ handleIsConfirm }: FormProps) {
   useEffect(() => {
     const subscription = watch((value) => {
       setCardData({
-        cardName: value.cardName || "Jane Appleseed",
+        cardName: value.cardName || "TEST",
         cardNumber: value.cardNumber || "0000 0000 0000 0000",
         expMonth: value.expMonth || "00",
         expYear: value.expYear || "00",
@@ -62,7 +62,7 @@ export default function Form({ handleIsConfirm }: FormProps) {
     }, 1000);
 
     setCardData({
-      cardName: "Jane Appleseed",
+      cardName: "YOUR CART IS ADDED",
       cardNumber: "0000 0000 0000 0000",
       expMonth: "00",
       expYear: "00",
@@ -76,11 +76,12 @@ export default function Form({ handleIsConfirm }: FormProps) {
       className="flex flex-col gap-5 lg:gap-3"
     >
       <div>
-        <Label name="cardName" text="CARDHOLDER NAME" />
+        <Label name="cardName" text="CARD-HOLDER  NAME" />
         <Input
           {...register("cardName")}
           name="cardName"
-          placeholder="e.g. Jane Appleseed"
+          placeholder="RIGHT YOUR NAME"
+          maxLength={30}
           error={!!errors.cardName}
           autoFocus={true}
         />
@@ -92,11 +93,11 @@ export default function Form({ handleIsConfirm }: FormProps) {
       </div>
 
       <div>
-        <Label name="cardNumber" text="CARDHOLDER NUMBER" />
+        <Label name="cardNumber" text="CARD-HOLDER  NUMBER" />
         <Input
           {...register("cardNumber")}
           name="cardNumber"
-          placeholder="e.g. 1234 5678 9123 0000"
+          placeholder="EXAMPLE:  5678 1234 9123 0000"
           maxLength={19}
           value={cardNumberInput}
           onChange={handleCardNumberChange}

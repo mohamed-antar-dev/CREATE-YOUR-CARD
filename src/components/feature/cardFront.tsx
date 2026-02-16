@@ -22,7 +22,7 @@ export default function CardFront() {
             {cardData.cardNumber || "0000 0000 0000 0000"}
           </h3>
           <div className="flex justify-between text-[11px]">
-            <p>{cardData.cardName.toUpperCase() || "Jane Appleseed"}</p>
+            <p>{cardData.cardName.toUpperCase() || "DONE"}</p>
             <p>{`${cardData.expMonth || "00"}/${cardData.expYear || "00"}`}</p>
           </div>
         </div>

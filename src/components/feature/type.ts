@@ -7,7 +7,6 @@ export type CardProviderProps = {
 export type CardContextType = {
   cardData: CardDataProps;
   setCardData: Dispatch<SetStateAction<CardDataProps>>;
-  // a way to describe the setstate fxn i get from usestate
 };
 
 export type InputProps = {
